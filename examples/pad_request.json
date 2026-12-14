@@ -1,0 +1,7 @@
+{
+  "action": "normalize_text",
+  "payload": {
+    "text": "  Pedido    listo  "
+  }
+}
+
